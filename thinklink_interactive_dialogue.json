@@ -1,0 +1,65 @@
+{
+    "title": "Hentesituation med vred forælder i børnehaven",
+    "description": "Træn konfliktnedtrappende kommunikation med en vred forælder. Dine valg påvirker samtalens udvikling.",
+    "start": {
+        "speaker": "Forælder",
+        "text": "Det her er helt uacceptabelt! Se på det tøj – det er gennemblødt og fuldstændig mudret! Jeg er træt af, at I ikke passer bedre på mit barn. Det kan jo blive syg af det her!",
+        "choices": [
+            {
+                "text": "Jeg kan godt høre, du er frustreret over situationen. Det er helt forståeligt. Vil du fortælle lidt mere om, hvad der bekymrer dig mest?",
+                "feedback": "Godt valg! Du anerkender forælderens følelser og inviterer til dialog.",
+                "next": {
+                    "speaker": "Forælder",
+                    "text": "Tak fordi du lytter. Jeg bliver bare bekymret for, om mit barn bliver syg. Kan vi finde en løsning?",
+                    "choices": [
+                        {
+                            "text": "Det forstår jeg godt. Vi kan tale om, hvordan vi sikrer ekstra skiftetøj fremover.",
+                            "feedback": "Perfekt! Du viser samarbejdsvilje og finder en løsning.",
+                            "end": true
+                        },
+                        {
+                            "text": "Det er en del af vores pædagogik, at børn må blive beskidte – men vi kan se på praktiske løsninger.",
+                            "feedback": "Godt! Du forklarer politikken og tilbyder kompromis.",
+                            "end": true
+                        }
+                    ]
+                }
+            },
+            {
+                "text": "Jeg forstår din bekymring. Hos os er det en del af vores pædagogik, at børn må lege ude og blive beskidte – det styrker deres motorik og trivsel.",
+                "feedback": "Okay valg. Du forklarer politikken, men husk også at anerkende følelser.",
+                "next": {
+                    "speaker": "Forælder",
+                    "text": "Det kan jeg godt forstå, men jeg synes stadig, det er for meget. Kan vi gøre noget ved det?",
+                    "choices": [
+                        {
+                            "text": "Ja, vi kan sørge for, at der altid er ekstra tøj klar.",
+                            "feedback": "God løsning! Du viser fleksibilitet.",
+                            "end": true
+                        },
+                        {
+                            "text": "Det er sådan vi gør her, og det må du acceptere.",
+                            "feedback": "Dårligt valg. Du afviser forælderens bekymring og eskalerer konflikten.",
+                            "end": true
+                        }
+                    ]
+                }
+            },
+            {
+                "text": "Det er altså ikke vores skyld – det er dit barn, der har valgt at lege i vandpytter.",
+                "feedback": "Dårligt valg. Du bliver defensiv og gør forælderen mere vred.",
+                "next": {
+                    "speaker": "Forælder",
+                    "text": "Det er helt uacceptabelt! Jeg vil tale med lederen nu!",
+                    "choices": [
+                        {
+                            "text": "Jeg henter lederen med det samme.",
+                            "feedback": "Du afslutter konflikten, men uden at løse problemet.",
+                            "end": true
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}
